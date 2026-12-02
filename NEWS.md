@@ -1,5 +1,10 @@
 # statistics-201 NEWS
 
+## Development version
+
+- Fixed the test directory path in `tests/testthat.R` so that the tests can be
+  run from the repository root
+
 ## v2.0.0 (2026-12-02)
 
 Release accompanying the JOSE paper, incorporating the remaining changes from
