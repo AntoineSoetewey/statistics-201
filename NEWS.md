@@ -4,6 +4,8 @@
 
 - Fixed the test directory path in `tests/testthat.R` so that the tests can be
   run from the repository root
+- Added a GitHub Actions workflow that runs the tests on every push and pull
+  request to `master`
 
 ## v2.0.0 (2026-12-02)
 
