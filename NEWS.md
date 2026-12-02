@@ -1,5 +1,10 @@
 # statistics-201 NEWS
 
+## Development version
+
+- Migrated hosting from shinyapps.io to Posit Connect Cloud; updated links to
+  the live apps (README, sidebar footer)
+
 ## v1.0.2 (2026-05-26)
 
 - Rewrite unit tests to focus on app-specific logic rather than base R functions

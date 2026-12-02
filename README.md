@@ -2,7 +2,7 @@
 
 A Shiny app for performing statistical inference on mean(s), proportion(s), and variance(s) — step by step, by hand.
 
-Live app: https://antoinesoetewey.shinyapps.io/statistics-201/
+Live app: https://antoinesoetewey-statistics-201.share.connect.posit.cloud/
 
 More details and a walkthrough: https://statsandr.com/blog/a-shiny-app-for-inferential-statistics-by-hand/
 
