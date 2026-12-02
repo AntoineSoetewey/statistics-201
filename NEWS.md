@@ -1,9 +1,17 @@
 # statistics-201 NEWS
 
-## Development version
+## v2.0.0 (2026-12-02)
+
+Release accompanying the JOSE paper, incorporating the remaining changes from
+the peer review.
 
 - Migrated hosting from shinyapps.io to Posit Connect Cloud; updated links to
-  the live apps (README, sidebar footer)
+  the live apps (README, sidebar footer) and removed the shinyapps.io
+  deployment configuration
+- Moved the link to the companion guide to the top of the sidebar panel
+  (AntoineSoetewey/statistics-101#18)
+- README: added instructions to run the app directly from GitHub with
+  `shiny::runGitHub()` (AntoineSoetewey/statistics-101#18)
 
 ## v1.0.2 (2026-05-26)
 
