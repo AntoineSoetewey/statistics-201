@@ -6,6 +6,8 @@ Live app: https://antoinesoetewey-statistics-201.share.connect.posit.cloud/
 
 More details and a walkthrough: https://statsandr.com/blog/a-shiny-app-for-inferential-statistics-by-hand/
 
+Part of a suite: Statistics 201 is one of three Shiny apps, with [Statistics 101](https://github.com/AntoineSoetewey/statistics-101) and [Statistics 202](https://github.com/AntoineSoetewey/statistics-202), described in a paper for the [Journal of Open Source Education](https://jose.theoj.org/). The paper and the three apps are gathered in the parent repository [statistics-101-201-202](https://github.com/AntoineSoetewey/statistics-101-201-202).
+
 ## Purpose and overview
 
 This app is designed to help students learn and practice inferential statistics. It guides users through hypothesis tests and confidence intervals for the most common one- and two-sample scenarios, showing all intermediate calculations so that the reasoning behind each procedure is transparent.
