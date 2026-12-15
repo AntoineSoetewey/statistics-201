@@ -1,12 +1,14 @@
 # statistics-201
 
+[![DOI](https://jose.theoj.org/papers/10.21105/jose.00372/status.svg)](https://doi.org/10.21105/jose.00372)
+
 A Shiny app for performing statistical inference on mean(s), proportion(s), and variance(s) — step by step, by hand.
 
 Live app: https://antoinesoetewey-statistics-201.share.connect.posit.cloud/
 
 More details and a walkthrough: https://statsandr.com/blog/a-shiny-app-for-inferential-statistics-by-hand/
 
-Part of a suite: Statistics 201 is one of three Shiny apps, with [Statistics 101](https://github.com/AntoineSoetewey/statistics-101) and [Statistics 202](https://github.com/AntoineSoetewey/statistics-202), described in a paper for the [Journal of Open Source Education](https://jose.theoj.org/). The paper and the three apps are gathered in the parent repository [statistics-101-201-202](https://github.com/AntoineSoetewey/statistics-101-201-202).
+Part of a suite: Statistics 201 is one of three Shiny apps, with [Statistics 101](https://github.com/AntoineSoetewey/statistics-101) and [Statistics 202](https://github.com/AntoineSoetewey/statistics-202), described in a [paper](https://doi.org/10.21105/jose.00372) published in the [Journal of Open Source Education](https://jose.theoj.org/). The paper and the three apps are gathered in the parent repository [statistics-101-201-202](https://github.com/AntoineSoetewey/statistics-101-201-202).
 
 ## Purpose and overview
 
@@ -82,6 +84,12 @@ This app is part of a set of three complementary Shiny apps developed for studen
 - **statistics-101** — compute probabilities for the main probability distributions: https://github.com/AntoineSoetewey/statistics-101
 - **statistics-201** — perform statistical inference on mean(s), proportion(s), and variance(s): https://github.com/AntoineSoetewey/statistics-201 (this app)
 - **statistics-202** — simple linear regression by hand: https://github.com/AntoineSoetewey/statistics-202
+
+## Citation
+
+If you use this app in your teaching or research, please cite the paper:
+
+> Soetewey, A. (2026). Statistics 101, 201, and 202: Three Shiny Apps for Teaching Probability Distributions, Inferential Statistics, and Simple Linear Regression. *Journal of Open Source Education*, 9(106), 372. https://doi.org/10.21105/jose.00372
 
 ## License
 
